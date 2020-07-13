@@ -8,4 +8,4 @@ Each verb and their arguments are represented with three simple classes inheriti
 1. To find out how to get started with CommandCore, check out [How to use the library in your project](https://github.com/tarikguney/command-core/wiki/How-to-use-the-library-in-your-project)
 2. Check out [Generate help automatically](https://github.com/tarikguney/command-core/wiki/Generate-Help-Automatically) page to learn more about one of the most important features of CommandCore Library.
 3. CommandCore comes with its in-house IoC Container which is simple to use. Check out [Dependency Injection with LightIoC Container](https://github.com/tarikguney/command-core/wiki/Dependency-Injection-with-LightIoC-Container) to learn more.
-4. Learn more about how to [associate multiple commands and options with the same type and property](https://github.com/tarikguney/command-core/wiki/Associate-multiple-commands-and-options-with-the-same-type-and-property)
+4. Learn more about how to [associate multiple commands and options with the same type and property](https://github.com/tarikguney/command-core/wiki/Associate-multiple-commands-and-options-with-the-same-type-and-property).
