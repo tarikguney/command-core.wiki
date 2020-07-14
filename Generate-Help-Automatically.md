@@ -7,11 +7,10 @@ Command Core prints out small documentation for the verbs and their associated o
 ```bash
 VERBS:
 ----------------------
-add: Adds a new person to the system.
+add (add-person) : Adds a new person to the system.
   Options:
-  --firstname: First name of the person provided.
+  --firstname (--fn) : First name of the person provided.
   --lastname: Last name of the person provided.
-  --haslicense (-hs): Indicates whether the person has a driver license
-  --age (-a)
-
+  --haslicense -hs: Indicates whether the person has a driver license
+  --age -a (--old -o) 
 ```
