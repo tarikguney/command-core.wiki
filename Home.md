@@ -9,3 +9,4 @@ Each verb and their arguments are represented with three simple classes inheriti
 2. Check out [Generate help automatically](https://github.com/tarikguney/command-core/wiki/Generate-Help-Automatically) page to learn more about one of the most important features of CommandCore Library.
 3. CommandCore comes with its in-house IoC Container which is simple to use. Check out [Dependency Injection with LightIoC Container](https://github.com/tarikguney/command-core/wiki/Dependency-Injection-with-LightIoC-Container) to learn more.
 4. Learn more about how to [associate multiple commands and options with the same type and property](https://github.com/tarikguney/command-core/wiki/Associate-multiple-commands-and-options-with-the-same-type-and-property).
+5. Visit [Set default values for option properties](https://github.com/tarikguney/command-core/wiki/Set-default-values-for-option-properties) to see how to set default values for the option properties.
