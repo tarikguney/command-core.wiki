@@ -4,6 +4,10 @@ There are many command-line parsing libraries out there, but most of them are un
 
 Each verb and their arguments are represented with three simple classes inheriting from the following base classes: `VerbBase`, `VerbViewBase`, and `VerbOptionsBase`. The verbs are parsed into these classes and the classes are populated with the necessary properties for the consumers to access. For instance, your Verb class will include a property called `Options` through which you can easily access the CLI arguments passed as part of the verb.
 
+## Changelog
+
+Find out what is changed in every release here: https://github.com/tarikguney/command-core/wiki/Changelog
+
 ## WIKI Reference
 1. To find out how to get started with CommandCore, check out [How to use the library in your project](https://github.com/tarikguney/command-core/wiki/How-to-use-the-library-in-your-project)
 2. Check out [Generate help automatically](https://github.com/tarikguney/command-core/wiki/Generate-Help-Automatically) page to learn more about one of the most important features of CommandCore Library.
